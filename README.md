@@ -4,7 +4,7 @@ A clean, modern, and bilingual web prototype for managing small rural libraries 
 
 ## Live Prototype
 
-**[Open GRAMA LIBRARY Prototype](https://ais-pre-n2ecdsubgfw4a3omvkbeyg-456631446103.asia-east1.run.app)**
+**[Open GRAMA LIBRARY Prototype]( https://hurainest.github.io/GRAMA-LIBRARY-Digital-Library-Management-for-Rural-Communities/)**
 
 > Note: This prototype stores all changes locally in your browser using `localStorage`, so books, members, and loan updates persist on your device without needing a backend server or login.
 
